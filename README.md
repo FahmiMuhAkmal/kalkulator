@@ -1,6 +1,6 @@
 # Kalkulator Sederhana
 
-Proyek latihan praktikum Git (kelompok Informatika).
+Proyek latihan praktikum Git (kelompok Informatika Unismuh).
 
 Dibuat oleh: Fahmi Muhammad Akmal
 
