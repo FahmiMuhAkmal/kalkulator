@@ -6,6 +6,13 @@ MAYOR.MINOR.PATCH.
 
 ## [Belum dirilis]
 
+### Ditambahkan
+- Perpangkatan dicantumkan di daftar fitur README.
+- Informasi penulis di `utilitas.py`.
+
+### Diubah
+- Deskripsi proyek di README diperjelas.
+
 ## [1.1.0] - 2026-12-01
 
 ### Ditambahkan
