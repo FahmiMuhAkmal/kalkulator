@@ -14,6 +14,8 @@ python3 kalkulator.py
 
 - Penjumlahan, pengurangan, perkalian, pembagian, dan maksimum
 - Perpangkatan
+- Modulus (sisa bagi), dengan pesan error bila pembagi nol
+- Akar kuadrat, dengan pesan error untuk bilangan negatif
 
 ## Penulis
 
