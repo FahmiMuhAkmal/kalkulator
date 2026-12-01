@@ -1,9 +1,26 @@
 # Catatan Perubahan
 
 Semua perubahan penting pada proyek kalkulator dicatat di file ini,
-dari yang terbaru ke yang terlama.
+dari yang terbaru ke yang terlama. Nomor versi mengikuti versi semantik
+MAYOR.MINOR.PATCH.
 
 ## [Belum dirilis]
+
+## [1.1.0] - 2026-12-01
+
+### Ditambahkan
+- Fungsi `pangkat(a, b)` di `utilitas.py` dan tampilannya di program utama.
+- Panduan pengguna di `docs/PANDUAN.md`.
+
+### Diubah
+- Hasil `bagi(a, b)` dibulatkan menjadi dua angka desimal.
+
+## [1.0.1] - 2026-12-01
+
+### Diperbaiki
+- Daftar fitur di README disesuaikan dengan fitur yang benar-benar ada.
+
+## [1.0.0] - 2026-12-01
 
 ### Ditambahkan
 - Fungsi `maksimum(a, b)` untuk mencari bilangan terbesar.
