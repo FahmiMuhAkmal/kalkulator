@@ -9,3 +9,7 @@ Dibuat oleh: Fahmi Muhammad Akmal
 ```
 python3 kalkulator.py
 ```
+
+## Fitur
+
+- Penjumlahan dan pengurangan
