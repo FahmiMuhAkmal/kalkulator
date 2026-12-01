@@ -2,6 +2,7 @@
 from utilitas import format_hasil
 
 
+# Menjumlahkan dua bilangan a dan b
 def tambah(a, b):
     return a + b
 
