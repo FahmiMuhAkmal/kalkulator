@@ -7,3 +7,7 @@ __pycache__/
 
 # File rahasia (jangan pernah di-commit)
 *.env
+
+# Lingkungan virtual dan file sementara
+venv/
+*.tmp
