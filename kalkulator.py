@@ -22,6 +22,12 @@ def bagi(a, b):
     return a / b
 
 
+def maksimum(a, b):
+    if a >= b:
+        return a
+    return b
+
+
 # Blok utama: hanya berjalan bila file dijalankan langsung
 if __name__ == "__main__":
     print("Kalkulator Sederhana Python")
@@ -29,3 +35,4 @@ if __name__ == "__main__":
     print(format_hasil("-", 7, 4, kurang(7, 4)))
     print(format_hasil("x", 6, 7, kali(6, 7)))
     print(format_hasil(":", 8, 2, bagi(8, 2)))
+    print(format_hasil("maks", 9, 4, maksimum(9, 4)))
