@@ -13,3 +13,7 @@ python3 kalkulator.py
 ## Fitur
 
 - Penjumlahan dan pengurangan
+
+## Penulis
+
+Fahmi Muhammad Akmal (NIM 105841105624)
