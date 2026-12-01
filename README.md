@@ -13,6 +13,7 @@ python3 kalkulator.py
 ## Fitur
 
 - Penjumlahan, pengurangan, perkalian, pembagian, dan maksimum
+- Perpangkatan
 
 ## Penulis
 
