@@ -6,6 +6,12 @@ dari yang terbaru ke yang terlama.
 ## [Belum dirilis]
 
 ### Ditambahkan
+- Fungsi `maksimum(a, b)` untuk mencari bilangan terbesar.
+- Bagian Penulis di README.
+- Fungsi `kali(a, b)` dan `bagi(a, b)` (dengan pengecekan pembagian nol),
+  dikembangkan paralel di branch terpisah lalu digabung.
+- Daftar fitur di README.
+- Fungsi `kurang(a, b)`.
 - Pola `venv/` dan `*.tmp` di `.gitignore` agar lingkungan virtual dan file
   sementara tidak ikut dilacak.
 - Komentar penjelas pada fungsi `tambah` dan blok utama program.
@@ -17,6 +23,7 @@ dari yang terbaru ke yang terlama.
 - README berisi judul, deskripsi singkat, dan nama pembuat proyek.
 
 ### Diubah
+- Judul program menjadi "Kalkulator Sederhana Python".
 - `bantuan.py` diganti nama menjadi `utilitas.py` dengan `git mv`, sehingga
   riwayat file tetap tersambung.
 
